@@ -1,0 +1,8 @@
+{
+  "name": "meeting",
+  "version": "1.0.0",
+  "description": "Microservice Meeting (entretiens)",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": { "eureka-js-client": "^4.5.0", "express": "^4.19.2" }
+}

@@ -1,0 +1,13 @@
+﻿HTTP/1.1 200 OK
+transfer-encoding: chunked
+Content-Type: application/json
+Date: Sat, 05 Dec 2026 19:43:26 GMT
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+X-XSS-Protection: 0
+Referrer-Policy: no-referrer
+
+[{"id":5,"name":"DevOps Engineer","description":"Docker, Kubernetes and Jenkins pipelines","available":true,"date":"2026-09-15","category":{"id":3,"name":"DevOps","description":"Cloud, CI/CD and infrastructure"}},{"id":2,"name":"Angular Developer","description":"Develop web front-ends with Angular","available":true,"date":"2026-09-10","category":{"id":1,"name":"Software Development","description":"Backend, frontend and mobile development jobs"}},{"id":1,"name":"Java Spring Boot Developer","description":"Build microservices with Spring Boot and Spring Cloud","available":true,"date":"2026-09-01","category":{"id":1,"name":"Software Development","description":"Backend, frontend and mobile development jobs"}},{"id":3,"name":"Data Analyst","description":"Dashboards and reporting with SQL and Power BI","available":true,"date":"2026-08-20","category":{"id":2,"name":"Data","description":"Data engineering, data science and BI"}},{"id":4,"name":"Data Engineer","description":"Build data pipelines","available":false,"date":"2026-07-15","category":{"id":2,"name":"Data","description":"Data engineering, data science and BI"}}]

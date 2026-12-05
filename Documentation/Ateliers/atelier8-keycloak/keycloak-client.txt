@@ -1,0 +1,29 @@
+﻿[ {
+  "clientId" : "account",
+  "directAccessGrantsEnabled" : false,
+  "publicClient" : true
+}, {
+  "clientId" : "account-console",
+  "directAccessGrantsEnabled" : false,
+  "publicClient" : true
+}, {
+  "clientId" : "admin-cli",
+  "directAccessGrantsEnabled" : true,
+  "publicClient" : true
+}, {
+  "clientId" : "apiGateway",
+  "directAccessGrantsEnabled" : true,
+  "publicClient" : true
+}, {
+  "clientId" : "broker",
+  "directAccessGrantsEnabled" : false,
+  "publicClient" : false
+}, {
+  "clientId" : "realm-management",
+  "directAccessGrantsEnabled" : false,
+  "publicClient" : false
+}, {
+  "clientId" : "security-admin-console",
+  "directAccessGrantsEnabled" : false,
+  "publicClient" : true
+} ]
